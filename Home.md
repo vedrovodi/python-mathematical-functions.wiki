@@ -1,8 +1,4 @@
 Welcome to the python-mathematical-functions wiki!
 
-The shortest way to write a calculator is ....
+Code blocks will be collected here, which will help pass the time writing code and, most importantly, do it in the fastest possible ways
 
-`n = input()`
-`while n != 'stop':`
-    `print(eval(n))`
-    `n = input()`
